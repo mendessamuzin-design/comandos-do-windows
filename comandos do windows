@@ -1,0 +1,139 @@
+1 comando: Help
+para que server:
+mostra todos os comandos, ajuda a localizar comandos.
+
+
+2 comando: Help dir
+para que server: para especifiacar os comandos.
+
+
+3 comando: cls
+para que serve: Limpar a tela do CMD
+
+
+4 comando: echo
+para que server exibe uma mensagem
+
+
+5 comando: echo off/ echo on
+para que serve: Oculta a exibição dos comandos durante a execução de um script. echo on para voltar a aparecer
+
+6 comando: ver.
+para que serve: mostra a versão do Windows.
+
+7 comando: winver.
+para que server: abre uma janela com informações da versão do Windows.
+
+8 comando: hostname.
+para que serve: mostra o nome do computador/servidor.
+
+9 comando: whoami.
+para que sever: mostra qual usuário está conectado.
+
+10 comando: whoami /user
+para que serve: mostra o usuário e seu identificador de segurança.
+
+11 comando: date /t
+para que serve: mostra a data atual.
+
+12 comando: time /t
+para que serve: mostra o horário atual.
+
+
+13 comando: title Servidor Windows/title
+para que serve: altera o titulo da janela CMD.
+
+
+14 comando: color 0A/color help
+para que serve: altera as cores do CMD.
+
+
+15 comando: doskey
+para que serve:permite recursos de edição e histórico de coamando.
+
+
+16 comando: doskey /history
+para que serve: mostra comandos digitados anteriormente na sessão.
+
+
+15 comando: shutdown /?
+para que serve: mostra a ajuda do comando de desligamento.
+
+
+16 comando: shutdown /a
+para que serve: cancela um desligamento/reinicialização.
+
+
+17 comando: type arquivo.txt
+para que serve: mostra o conteúdo de um arquivo de texto no CMD.
+
+
+18 comando: comando | more
+para que serve: exibe resultados grandes páginas por páginas.
+
+
+19 comando: find "Windows" arquivo.txt
+para que serve: procura uma palavra dentro de um arquivo.
+
+
+20 comando: findstr "erro" log.txt
+para que serve: pesquisa textos usando recursos mais avançados.
+
+
+21 comando: dir
+para que serve: lista de arquivos e pasta.
+
+
+22 comando: dir /w
+para que serve: exibe os arquivos em formato compacto.
+
+
+23 comando: cd
+para que serve: mostra o diretório atual.
+
+
+24 comando: mkdir projetos
+para que serve: também cria diretórios.
+
+
+25 comando: 
+rd pastateste
+rd pasta
+rd projetos
+para que serve: remove uma pasta vazia.
+
+
+26 comando: ipconfig
+para que serve: mostra as principais informações de rede.
+
+
+27 comando: ipconfig /all
+para que serve: mostra informações completas dos adaptadores de rede.
+
+
+28 comando: ipconfig /flushdns
+para que serve: limpa o cache DNS do computador.
+
+
+29 comando: ipconfig /renew
+para que serve: solicita uma nova configuração IP através do DHCP.
+
+
+30 comando: ping
+para que serve: testa a comunicação com outro equipamento.
+
+
+31 comando: tracert
+para que serve: mostra o caminho que os pacotes percorrem até um destino.
+
+
+32 comando: nslookup
+para que serve: consulta informações de DNS.
+
+
+33 comando: getmac
+para que serve: mostra o endereço MAC das interfaces de rede.
+
+
+34 comando: route print
+para que serve: mostra a tabela de roteamento do servidor.
